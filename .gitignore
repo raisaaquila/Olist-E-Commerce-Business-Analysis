@@ -1,0 +1,26 @@
+# .gitignore
+
+# Data files (too large for GitHub)
+*.csv
+*.zip
+data/*.csv
+data/*.zip
+
+# Database files
+*.db
+*.sqlite
+*.sql.bak
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+config.ini
+*_credentials.json
