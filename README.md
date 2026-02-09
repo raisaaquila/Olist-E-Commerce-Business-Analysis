@@ -46,6 +46,6 @@ Certain more niche categories show significantly higher loyalty, such as Home Co
 ## Final Recommendations
 
 - Focus marketing efforts and provide subsidized promotions on high-retention categories (Home Comfort and Security) to capitalize on their natural retention pattern.
-- Prioritize carrier improvements in AL (Alagoas) and MA (Maranhao) to bring their on-time rates closer to the 90%+ national average.
+- Prioritize carrier improvements in AL (Alagoas) and MA (Maranhao) to bring their on-time rates closer to the 90%+ national target.
 - Since satisfaction drops as the "early delivery" window closes, Olist should revise estimated delivery dates in the Northeast to manage expectations better and protect review scores.
 - Increase marketing effort for the upcoming November 2018 to repeat November 2017 Black Friday success.
