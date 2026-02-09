@@ -35,7 +35,7 @@ def generate_visualizations():
     except Exception as e: print(f"Error Revenue/AOV: {e}")
 
     try:
-        df = pd.read_csv('logistics_otdr.csv')
+        df = pd.read_csv('results/logistics_otdr.csv')
         df = df.sort_values('on_time_delivery_rate_pct', ascending=False)
         
         plt.figure(figsize=(12, 10))
